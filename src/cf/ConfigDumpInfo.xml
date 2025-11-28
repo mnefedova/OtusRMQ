@@ -913,12 +913,12 @@
 		<Metadata name="ScheduledJob.ОбновлениеИсторииДанных.Schedule" id="684c1d4d-b741-42b4-8e71-cf54b2ba5827.0" configVersion="65871103f304a04da33df038153a8bac00000000"/>
 		<Metadata name="ScheduledJob.ОбработкаБотов" id="f1e43fae-966a-4fc8-8f08-d86e6ea9c07f" configVersion="dd7d42ea114fae4db04083281f8be4db00000000"/>
 		<Metadata name="ScheduledJob.ОбработкаБотов.Schedule" id="f1e43fae-966a-4fc8-8f08-d86e6ea9c07f.0" configVersion="0c2456a8eecc9f4781130c6d5c0f902900000000"/>
-		<Metadata name="ScheduledJob.ОтправкаСообщенийRMQ" id="d3af2f27-4110-4f6a-b534-a8772e2af0b8" configVersion="4e3dfa7ed0eaeb4eba89e6b4c9ca2f4500000000"/>
-		<Metadata name="ScheduledJob.ОтправкаСообщенийRMQ.Schedule" id="d3af2f27-4110-4f6a-b534-a8772e2af0b8.0" configVersion="d65f7a28f81d164e9e73f196ffc08eec00000000"/>
+		<Metadata name="ScheduledJob.ОтправкаСообщенийRMQ" id="d3af2f27-4110-4f6a-b534-a8772e2af0b8" configVersion="e9a485fe55f50b49998ebfad4579346200000000"/>
+		<Metadata name="ScheduledJob.ОтправкаСообщенийRMQ.Schedule" id="d3af2f27-4110-4f6a-b534-a8772e2af0b8.0" configVersion="9b3d9629dda0c84fb40781ab0ad5d2bc00000000"/>
 		<Metadata name="ScheduledJob.ПерестроениеАгрегатовПродаж" id="ea8d5a24-df99-447f-b00e-725a0c392972" configVersion="5c959cde02decd42ba8812699ed7bac200000000"/>
 		<Metadata name="ScheduledJob.ПерестроениеАгрегатовПродаж.Schedule" id="ea8d5a24-df99-447f-b00e-725a0c392972.0" configVersion="45ffab551d8872449d090488597bbc7f00000000"/>
-		<Metadata name="ScheduledJob.ПолучениеСообщенийRMQ" id="d849af18-1d50-43e9-a368-bf8f758518c6" configVersion="691cadf8c9618446b7d32ce6ec6b6fde00000000"/>
-		<Metadata name="ScheduledJob.ПолучениеСообщенийRMQ.Schedule" id="d849af18-1d50-43e9-a368-bf8f758518c6.0" configVersion="b028e835d43af3488495ac72c75ad9d800000000"/>
+		<Metadata name="ScheduledJob.ПолучениеСообщенийRMQ" id="d849af18-1d50-43e9-a368-bf8f758518c6" configVersion="6ad59d6aecaa7245af2fb15a5a606fee00000000"/>
+		<Metadata name="ScheduledJob.ПолучениеСообщенийRMQ.Schedule" id="d849af18-1d50-43e9-a368-bf8f758518c6.0" configVersion="fe793b915163a44cac475979af3077bd00000000"/>
 		<Metadata name="ScheduledJob.СлияниеИндексаППД" id="0874a3c0-0d16-4172-b467-f0666d5fcaee" configVersion="146ca2affd2c7f4397f540bc3193c6c400000000"/>
 		<Metadata name="ScheduledJob.СлияниеИндексаППД.Schedule" id="0874a3c0-0d16-4172-b467-f0666d5fcaee.0" configVersion="31a6c55219e90743bc2e76381b1ed18200000000"/>
 		<Metadata name="SessionParameter.ТекущийПользователь" id="9613951b-d598-4dd7-91bd-6a4c0b521037" configVersion="3f780e7b8031344396c142ac29433d4a00000000"/>
